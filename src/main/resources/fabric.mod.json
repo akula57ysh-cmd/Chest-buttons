@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "chestbuttons",
+  "version": "1.0.0",
+  "name": "Chest Buttons",
+  "description": "Кнопки Взять все / Сложить все / Выкинуть все в сундуке",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.example.chestbuttons.ChestButtonsClient"]
+  },
+  "depends": {
+    "java": ">=21",
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.4",
+    "fabric-api": "*"
+  }
+}
